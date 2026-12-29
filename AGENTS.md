@@ -1,6 +1,6 @@
 # Fyle maintenance
 
-Canonical upstream: https://github.com/seridian-dev/fyle (MIT).
+Canonical upstream: https://github.com/4cecoder/fyle (MIT).
 Read docs/architecture.md and CONTRIBUTING.md before changing module boundaries.
 
 Use a failing regression test for behavior changes, then implement and refactor.
