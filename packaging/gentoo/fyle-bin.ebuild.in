@@ -1,7 +1,7 @@
 EAPI=8
 
 DESCRIPTION="Fyle desktop file manager and native source editor"
-HOMEPAGE="https://github.com/seridian-dev/fyle"
+HOMEPAGE="https://github.com/4cecoder/fyle"
 LICENSE="MIT"
 SLOT="0"
 KEYWORDS="~amd64 ~arm64"
@@ -13,7 +13,7 @@ case ${ARCH} in
 	*) die "Unsupported architecture: ${ARCH}" ;;
 esac
 
-SRC_URI="https://github.com/seridian-dev/fyle/releases/download/v${PV}/fyle-${PV}-linux-${FYLE_TRIPLE}.tar.gz"
+SRC_URI="https://github.com/4cecoder/fyle/releases/download/v${PV}/fyle-${PV}-linux-${FYLE_TRIPLE}.tar.gz"
 S="${WORKDIR}/fyle-${PV}-linux-${FYLE_TRIPLE}"
 
 RDEPEND="

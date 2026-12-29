@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/seridian-dev/fyle/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/seridian-dev/fyle?color=2fe3d0&labelColor=081525"></a>
-  <a href="https://github.com/seridian-dev/fyle/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/seridian-dev/fyle/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/4cecoder/fyle/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/4cecoder/fyle?color=2fe3d0&labelColor=081525"></a>
+  <a href="https://github.com/4cecoder/fyle/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/4cecoder/fyle/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2fe3d0?labelColor=081525"></a>
   <img alt="Platforms: Linux, macOS, Windows" src="https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20windows-2fe3d0?labelColor=081525">
 </p>
@@ -38,11 +38,11 @@ folder.
 ## Install
 
 Download a build for your system from the
-[latest release](https://github.com/seridian-dev/fyle/releases/latest) and check it
+[latest release](https://github.com/4cecoder/fyle/releases/latest) and check it
 against `SHA256SUMS`. From source (Rust, Bash and Python 3 required):
 
 ```sh
-git clone https://github.com/seridian-dev/fyle && cd fyle
+git clone https://github.com/4cecoder/fyle && cd fyle
 cargo build --release          # binaries land in target/release
 ./install.sh                   # Linux/macOS user install with updates
 ```
@@ -69,7 +69,7 @@ error instead of falling back to permanent deletion.
 **Does it send data anywhere?** No telemetry is uploaded. Crash reports stay local.
 
 **How do I report a bug or contribute?** See [CONTRIBUTING.md](CONTRIBUTING.md) and open an
-[issue](https://github.com/seridian-dev/fyle/issues).
+[issue](https://github.com/4cecoder/fyle/issues).
 
 ---
 
@@ -157,7 +157,7 @@ resources. F5 refreshes the folder and its selected-file preview after reselecti
 
 ## Build and install
 
-Prebuilt binaries are attached to tagged [GitHub releases](https://github.com/seridian-dev/fyle/releases).
+Prebuilt binaries are attached to tagged [GitHub releases](https://github.com/4cecoder/fyle/releases).
 Linux releases include x86_64 and ARM64 tarballs, Debian/Ubuntu `.deb`,
 Fedora/openSUSE `.rpm`, Arch Linux pacman packages, Nix, Flatpak, AppImage and a
 Gentoo overlay. The Linux binaries are

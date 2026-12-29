@@ -6,7 +6,7 @@ version match, builds the desktop and CLI binaries, packages them, then creates
 a GitHub release with generated notes and SHA-256 checksums. The Linux package
 metadata and staging logic live in `.nfpm.yaml` and `scripts/package_linux.sh`.
 GitHub's artifact attestation service records build provenance for each release
-asset; verify one with `gh attestation verify <asset> --repo seridian-dev/fyle`.
+asset; verify one with `gh attestation verify <asset> --repo 4cecoder/fyle` (use `seridian-dev/fyle` for 0.10.1 and older, which were signed under the old address).
 
 The matrix publishes:
 
@@ -37,7 +37,7 @@ manual installs; its `bin/` directory contains `fyle` and `fyle-cli`, and its
 `share/applications/` directory contains the desktop entry. The source-based
 `install.sh` updater is a separate installation path.
 
-For Nix, run `nix profile install github:seridian-dev/fyle`. Install a Flatpak
+For Nix, run `nix profile install github:4cecoder/fyle`. Install a Flatpak
 bundle with `flatpak install --user ./fyle-*.flatpak`; Flatpak obtains its
 Freedesktop runtime from Flathub and uses filesystem access so Fyle can manage
 your files. Launch it with `flatpak run dev.seridian.Fyle`. Make an AppImage executable and launch it with

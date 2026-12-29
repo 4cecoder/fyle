@@ -40,7 +40,7 @@
 
           meta = {
             description = "A cyberpunk desktop file manager and native source editor";
-            homepage = "https://github.com/seridian-dev/fyle";
+            homepage = "https://github.com/4cecoder/fyle";
             license = lib.licenses.mit;
             mainProgram = "fyle";
             platforms = systems;
